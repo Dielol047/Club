@@ -35,7 +35,7 @@ public class Main {
                     int t = pedirOpcionEnRango(sc, "Ingrese el tipo (1 para VIP, 2 para REGULAR): ", 1, 2);
                     Tipo tipo = (t == 1) ? Tipo.VIP : Tipo.REGULAR;
                     try {
-                        System.out.println("DEBUG ID CLUB EN AFILIAR: " + System.identityHashCode(c));
+                        
                         c.afiliarSocio(cedula, nombre, tipo);
                         System.out.println("Socio afiliado con éxito.");
                     } catch (Exception e) {
